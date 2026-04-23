@@ -12,7 +12,7 @@ model User {
   email       String       @unique
   password    String
   name        String
-  role        Role         @default("VENDEDOR")
+  role        Role         @default(VENDEDOR)
   active      Boolean      @default(true)
   createdAt   DateTime     @default(now())
   updatedAt   DateTime     @updatedAt
@@ -28,7 +28,7 @@ model Lead {
   phone          String?
   estimatedValue Decimal      @default(0)
   saasPlan       String?
-  stage          Stage        @default("NOVO_LEAD")
+  stage          Stage        @default(NOVO_LEAD)
   userId         String
   createdAt      DateTime     @default(now())
   updatedAt      DateTime     @updatedAt
